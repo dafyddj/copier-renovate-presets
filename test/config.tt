@@ -10,8 +10,11 @@ full_name:copier-renovate-presets
 create_catalogues:true
 
 [collate_file]
+check-json-in-config_py:.cicd/hooks/check-json-in-config.py
 configure-renovate-updates_json:configure-renovate-updates.json
 group-by-manager_json:group-by-manager.json
+main_yml:.github/workflows/main.yml
+pre-commit_yaml:.pre-commit-config.yaml
 update-chef-workstation_json:update-chef-workstation.json
 update-github-actions_json:update-github-actions.json
 update-gitlab-ci_json:update-gitlab-ci.json
